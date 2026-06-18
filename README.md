@@ -8,7 +8,7 @@ Uma API REST simples construída com **Laravel 10** que demonstra boas práticas
 
 ## Instalação
 ```bash
-cd /home/impar/github-projects/laravel-todo-api
+cd /home/github-projects/laravel-todo-api
 composer install
 ```
 
